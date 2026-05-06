@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Training outputs and checkpoints
+outputs/
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# Large DAS / MATLAB data files
+*.mat
+*.h5
+*.hdf5
+*.bin
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
